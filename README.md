@@ -2,7 +2,7 @@
 
 ### 1. Reconnaissance (Information Gathering)
 
-Always start with nmap to scan for open port and services.
+Start with nmap to scan for open port and services.
 
 ```nmap -sC -sV -Pn -vv 10.150.150.11```
 <img width="1256" height="882" alt="Scanning 1" src="https://github.com/user-attachments/assets/96e2dbab-8178-4e16-8a51-8eeee7ba5f13" />
