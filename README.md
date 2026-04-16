@@ -73,11 +73,6 @@ Then i found that i can add a file. So lets try to upload the reverse shell.
 
 <img width="1253" height="557" alt="Screenshot 2026-04-15 212824" src="https://github.com/user-attachments/assets/eabd8167-bc36-4103-9e78-14521f9ea27b" />
 
-<img width="1274" height="600" alt="shell php" src="https://github.com/user-attachments/assets/297c940d-08ad-45a9-bdfc-fc0cf36d5b05" />
-
-Nothing happen. 
-
-Lets try Command Injection via web shell
 
 ```
 ?cmd=whoami
